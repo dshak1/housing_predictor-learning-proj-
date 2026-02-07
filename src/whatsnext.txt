@@ -1,0 +1,5 @@
+up next i wanna learn more about how to manually compute the ebst split (mse math)
+
+ml intutuiion theory
+
+rf vs gb
