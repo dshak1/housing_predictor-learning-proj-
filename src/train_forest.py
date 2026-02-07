@@ -15,8 +15,8 @@ forest = RandomForestRegressor(
     n_jobs=-1
 )
 
-forest.fit(X_train, y_train)
+forest.fit(X_train, y_train) 
 pred = forest.predict(X_test)
 
 rmse = np.sqrt(mean_squared_error(y_test, pred))
-print("Random Forest RMSE:", rmse)
+print("Random Forest RMSE:", rmse) 
